@@ -1,7 +1,6 @@
-Vipul Mittal, Mechanical Engineering undergrad at IIT Kanpur.
+hi im vipul mittal, an mechanical engineering undergrad at IIT Kanpur.
 
-I work mostly in C and C++ on numerical geometry, robotics/flight-control simulation, and low-level systems runtime bugs. When I dig into an upstream codebase, I try to verify fixes against the real runtime (SITL, QEMU/KVM, or reference backends) and leave behind tight regression tests.
-
+I work mostly in C and C++ on numerical geometry, robotics/flight-control simulation, and low-level systems runtime bugs. Sometimes python too, open to exploring new stacks :)
 ### Selected Upstream Work
 
 - **ArduPilot** (`ArduPilot/ardupilot`): Fixed a sign error in `AC_Fence::update_safe_alt_min()` that allowed Plane FBWB/CRUISE to descend below `FENCE_ALT_MIN`, with a Plane SITL autotest ([#35585](https://github.com/ArduPilot/ardupilot/pull/35585), merged). Reported `Vector2::circle_segment_intersection()` root-ordering bug affecting exclusion-circle braking ([#35639](https://github.com/ArduPilot/ardupilot/issues/35639)).
